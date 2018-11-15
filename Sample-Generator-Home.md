@@ -1,3 +1,0 @@
-# Sample Generator
-
-[Installation](Installation)
