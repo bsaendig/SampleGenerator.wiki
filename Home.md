@@ -1,1 +1,3 @@
-Welcome to the SampleGenerator wiki!
+# Sample Generator
+
+[Installation](Installation)
